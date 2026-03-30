@@ -1,2 +1,2 @@
 # Calculator
-It' a calculator in C
+It's a calculator in C
